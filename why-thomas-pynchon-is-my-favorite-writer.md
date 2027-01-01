@@ -1,4 +1,6 @@
-Thomas Pynchon
+# Thomas Pynchon
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/why-thomas-pynchon-is-my-favorite-writer.md))*
+
 
 Pynchon has a special love for the losers lost on the wayside of the American dream. - The New York Times
 
