@@ -1,4 +1,5 @@
 # The Aesthetic Values That Can Be Taken From *E.T. the Extra-Terrestrial*
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/aesthetic-values-et-the-extra-terrestrial.md))*
 
 ---
 
