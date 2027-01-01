@@ -2,6 +2,7 @@
 *Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/equality-of-outcome.md))*
 
 "I view class difference as contrary to justice." - Albert Einstein
+
 Pre-text: If someone said: "My goal is to be no wealthier than the poorest person and for the poorest person to be wealthy enough," that sounds like a noble spirit to me. It sounds a lot like something Jesus Christ would say, so billions of people must agree. Rich only exists when there is poor. Equality by definition creates average lives. Moreover, there will never be enough resources for all to be rich. Not everyone can have a bar of gold. But even if they did, others can only pay so much for it.
 
 Some claim you wouldn't want to live in a world with equal outcome/a system that involves equal outcome in its philosophy is heading for destruction.
