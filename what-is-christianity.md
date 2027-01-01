@@ -1,4 +1,5 @@
 # What is Christianity 
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/what-is-christianity.md))*
 
 Pre-text: Insofar as man being made in God's image, one mustn't look beyond the wisdom found in the Bible, for it is representative of the image of God. Insofar as being able to read, well, that's a different story. Christianity's foundation is that of a God who sacrifices his own child for all the rest of us, yet in the Australian Christian religion today, the view is that we should only care about ourselves and watch the rest burn in hell. 
 
