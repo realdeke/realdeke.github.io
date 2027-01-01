@@ -1,4 +1,5 @@
 The Basics of Understanding People and Relationships
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/the-architecture-of-connection.md))*
 
 "The most beautiful experience we can have is the mysterious. It is the fundamental emotion which stands at the cradle of true art and true science. Whoever does not know it can no longer wonder, no longer marvel, is as good as dead, and his eyes are dimmed" - Albert Einstein. 
 
