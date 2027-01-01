@@ -1,4 +1,6 @@
-What Is the Meaning of Life?
+# What Is the Meaning of Life?
+*Published January 1, 2027 ([Verify on GitHub](https://github.com))*
+
 
 Pre-text: The universe doesn't care about your personal narrative. You may have only just met the person who is going to be the love of your life -- it's the culmination of your whole project for happiness -- and then stepped into the street as a truck hits you and you die. That's mortality. 
 
