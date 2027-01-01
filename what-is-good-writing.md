@@ -1,4 +1,5 @@
 # What Is Good Writing?
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/what-is-good-writing.md))*
 
 Pre-text: Virginia Woolf believed that writing was merely painting with one’s words.
 
