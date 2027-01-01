@@ -1,4 +1,6 @@
 Unregulated Markets
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/unregulated-markets.md))*
+
 
 It is almost implausible to consider society today without markets at all. Instead of wishing for markets to disappear overnight, we can understand them along a spectrum between two poles: planning and no planning.
 
