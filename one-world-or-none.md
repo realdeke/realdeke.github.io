@@ -1,4 +1,5 @@
 # One World or None: Why National Competition Is Costing Us the Earth
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/one-world-or-none.md))*
 
 Watching a David Attenborough documentary makes you realize we can only solve the earth's problems by working together as one world rather than as individual nations. But we don't work together. With competition, countries feel forced to never be the ones yielding. The only way one nation yields to another is through imperialist pressure. Otherwise, they feel compelled to never fall behind a world that wants to leave them behind for its own gratification. 
 
