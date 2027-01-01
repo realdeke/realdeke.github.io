@@ -1,5 +1,5 @@
 # Political Views and How to Head Toward a Post-Capitalist Society
-*Published January 1, 2027 ([Verify on GitHub](https://github.com))*
+*Published January 1, 2027 ([Verify on GitHub](DOMAIN_HERE/realdeke/realdeke.github.io/commits/main/political-views-post-capitalist-society.md))*
 
 
 My political views are that most people mean well but often don't have the right answers because they're underestimating the difficulty in finding them. Sometimes the answers, particularly if they have to do with some of the most difficult problems, are not easy to see. If I were to sit down with most people, we'd probably have a lot in common as far as values go. The difference is how we achieve those values not just for ourselves but for others.
