@@ -1,4 +1,5 @@
 # There Is No Need to Get So Upset When Opposition Exists
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/why-we-still-need-to-listen-to-the-opposition.md))*
 
 We see today much hatred between two sides of politics mostly because each side sees each other as aesthetically as putrid as the other. And I myself fall victim to this as well. But the wider definition of "opposition" also needs to be understood.
 
