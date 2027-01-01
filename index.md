@@ -2,6 +2,8 @@ Happy New Year, and welcome to my personal writing space! I’m launching this s
 
 I used to publish these pieces on my personal Facebook until some random guy quipped, *"Who are you talking to?!"* and laughed. According to my stats, the actual answer was roughly 6,000 people via my connected websites -- but I’ll admit he had a point. With zero comments on the feed, posting essays into the void did look a little suss. So, I decided to give my writing a proper home of its own instead.
 
+I’ve already written about 25 essays since 2020, and my goal is to migrate every single one of them here before the day is out. I'm six essays in, and let me tell you, it’s a massive slog. Which brings me to a quick public service announcement: I keep reading that AI has officially made Content Management Systems obsolete. Having just spent my New Year's Day manually wrangling Markdown files, I can confidently say that anyone trying to run a serious business without a CMS is completely kidding themselves. 
+
 - [Unregulated Markets](unregulated-markets.html)
 
 - [The Soviet Union](the-soviet-union)
