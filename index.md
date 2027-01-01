@@ -4,6 +4,8 @@ I used to publish these pieces on my personal Facebook until some random guy qui
 
 I’ve already written about 25 essays since 2020, and my goal is to migrate every single one of them here before the day is out. I'm six essays in, and let me tell you, it’s a massive slog. Which brings me to a quick public service announcement: I keep reading that AI has officially made Content Management Systems obsolete. Having just spent my New Year's Day manually wrangling Markdown files, I can confidently say that anyone trying to run a serious business without a CMS is completely kidding themselves. 
 
+- [Direct Democracy vs. Capitalism and Markets](direct-democracy-vs-capitalism-and-markets.html)
+
 - [What Is Good Writing?](what-is-good-writing.md)
 
 - [The Architecture of Connection: Intellect, Aesthetics, and the Search for Understanding](the-architecture-of-connection.md)
