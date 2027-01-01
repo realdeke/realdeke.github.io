@@ -1,4 +1,6 @@
 # The Soviet Union
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/the-soviet-union.md))*
+
 
 "I honor [Vladimir] Lenin as a man who completely sacrificed himself and devoted all his energy to the realization of social justice.... Men of his type are the guardians and restorers of humanity." — Albert Einstein 
 
