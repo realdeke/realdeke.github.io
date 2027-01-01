@@ -1,0 +1,11 @@
+# There Is No Need to Get So Upset When Opposition Exists
+
+We see today much hatred between two sides of politics mostly because each side sees each other as aesthetically as putrid as the other. And I myself fall victim to this as well. But the wider definition of "opposition" also needs to be understood.
+
+It is difficult to always have the right answers. I don't believe in only using feedback as a model for success, but feedback is something that should be welcomed. For instance, if people are suffering, that is feedback that has merit and feedback which leaders can listen to and learn from. Every responsible leader should be interested in hearing feedback, even when that feedback is coming from the opposition. No socialist or capitalist system should be set up in such a way (i.e., overly autocratic and anti-democratic) that those doing the leading are unaware of the feelings of its citizens. Even if most of it is opinion you don't agree with, the feedback must keep coming just in case it begins to contain some accurate and important information (i.e., real unjustified human suffering).
+
+Notes:
+
+Additionally, it would be wrong to view the opposition as the enemy for as long as the opposition is made up of poisoned minds. Many people announce the media as the enemy and speak of how much propaganda exists, yet, they haven't understood they are the victims. Still, listening to feedback from a poisoned mind is precisely the point. Just because someone generally has no coherent argument doesn't mean they shouldn't be listened to, nor does it mean there isn't an element of truth to be found in what they are saying. Understanding the suffering and viewpoints of others is necessary to get a proper view of a situation and ensure we aren't missing anything.
+
+Though "centralization" is now a demonized word, it's not how central one's system is that creates the problems; it's how autocratic it is. In particular, how overly autocratic it is. It is assumed these two things are synonymous, but they're not. For instance, you could set up a mechanically centralized system that is still democratic via a direct democratic vote. In such a case, it wouldn't be the centralized system that deserves the blame; it would be the majority of the votes.
