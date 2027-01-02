@@ -1,4 +1,5 @@
 # Why Protesting Isn’t an Anti-Democratic Action
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/why-protesting-isnt-an-anti-democratic-action.md))*
 
 Without being anti-democratic, try to change the world the way you would like to see a change in it. Using a voice without directly causing revolutions is a positive innovation.
 
