@@ -1,5 +1,5 @@
 # Equality of Outcome
-*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/equality-of-outcome.md))*
+*Published January 2, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/equality-of-outcome.md))*
 
 "I view class difference as contrary to justice." - Albert Einstein
 
