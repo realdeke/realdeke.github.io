@@ -6,7 +6,7 @@ I’ve already written about 25 essays since 2020, and my goal is to migrate eve
 
 Each essay is published in the order I wrote them in, and I will eventually add the date originally published at the bottom of each and hopefully add internal links to make reading the related essays easier, which is a feature Facebook didn't have. 
 
-Update: Turns out I got sick on New Year's Day even though I didn't do anything in general lately except go to the beach a few times a day. So this project was postponed and now becomes more complicated. But oh well. It's mostly just the dates that are inserted manually that I need to try to be truthful about. 
+Update: Turns out I came down with a cold on New Year's Day, even though I didn't do anything in general lately except go to the beach a few times a day. So this project was postponed and now becomes more complicated. But oh well. It's mostly just the dates that are inserted manually that I need to try to be truthful about. 
 
 - [Ernest Hemingway](ernest-hemingway.html)
 
