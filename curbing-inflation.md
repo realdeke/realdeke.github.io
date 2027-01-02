@@ -1,5 +1,5 @@
 # Curbing Inflation
-*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/curbing-inflation.md))*
+*Published January 2, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/curbing-inflation.md))*
 
 “You don't know it yet, but you're the NINJA generation: no income, no job, no assets. You've got a lot to look forward to.”
 — Wall Street: Money Never Sleeps
