@@ -1,4 +1,5 @@
 # Don DeLillo
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/don-delillo.md))*
 
 Pre-text: One thing you learn about vanity is that there is a reason it's an obvious problem: If the vain were ever to stop obsessively pursuing selfish interests, they'd soon fall. Grandiosity not only keeps them moving and interested but ensures them some material status in a world that might otherwise forget them.
 
