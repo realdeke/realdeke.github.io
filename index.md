@@ -4,6 +4,8 @@ I used to publish these pieces on my personal Facebook until some random guy qui
 
 I’ve already written about 25 essays since 2020, and my goal is to migrate every single one of them here before the day is out. I'm six essays in, and let me tell you, it’s a massive slog. Which brings me to a quick public service announcement: I keep reading that AI has officially made Content Management Systems obsolete. Having just spent my New Year's Day manually wrangling Markdown files, I can confidently say that anyone trying to run a serious business without a CMS is completely kidding themselves. 
 
+- [Investing (Within a Capitalist Society) and How We’ve Come to View Money](investing-within-a-capitalist-society)
+
 - [Achieving a Merit-Based System](achieving-a-merit-based-system.html)
 
 - [Equality of Outcome](equality-of-outcome.html)
