@@ -1,5 +1,5 @@
 # Direct Democracy vs. Capitalism and Markets
-*Published January 2, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/direct-democracy-vs-capitalism-and-markets.md))*
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/direct-democracy-vs-capitalism-and-markets.md))*
 
 "I am absolutely convinced that no wealth in the world can help humanity forward, even in the hands of the most devoted worker in this cause. The example of great and pure individuals is the only thing that can lead us to noble thoughts and deeds. Money only appeals to selfishness and irresistibly invites abuse. Can anyone imagine Moses, Jesus, or Gandhi armed with the money bags of Carnegie?" — Albert Einstein
 
