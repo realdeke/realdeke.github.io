@@ -1,5 +1,6 @@
 
-Investing (Within a Capitalist Society) and How We’ve Come to View Money
+# Investing (Within a Capitalist Society) and How We’ve Come to View Money
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/investing-within-a-capitalist-society.md))*
 
 "The benefits that the inventive genius of man has conferred on us in the last hundred years could make life happy and care-free, if organization had been able to keep pace with technical progress. As it is, in the hands of our generation these hard-won achievements are like a razor wielded by a three-year-old child. The possession of marvelous means of production has brought selfishness and care instead of freedom." — Albert Einstein
 
