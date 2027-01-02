@@ -1,5 +1,5 @@
 # Ernest Hemingway
-*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/ernest-hemingway.md))*
+*Published January 2, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/ernest-hemingway.md))*
 
 Pre-text: When you read, you learn a lot about life. In everyday life, the word "power" itself is criticized as an unacceptable power structure that shouldn't exist: "no one should be powerful." With some reading, you'll soon learn that power is not only not evil, but quite necessary. It just depends on what kind of power you're talking about. Where would the world be without literary power, for instance? Though it still has a ways to go, the world is certainly wiser than it would be without it. Rather than demonizing power in and of itself, we should see that where there is beauty, there is power; all else is weak.
 
