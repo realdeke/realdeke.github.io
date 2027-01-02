@@ -1,4 +1,5 @@
 # Rachel Kushner
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/rachel-kushner.md))*
 
 Most men probably wouldn't list a female writer as one of their favorites, in part because women often write on themes that don't ooze masculinity and therefore they don't enjoy reading them and in part because they'd worry they don't appear masculine enough by reading them. But I like the work of Rachel Kushner very much and am willing to admit it.
 
