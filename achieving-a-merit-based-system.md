@@ -1,4 +1,5 @@
 # Achieving a Merit-Based System
+*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/achieving-a-merit-based-system.md))*
 
 Pre-text: Albert Einstein said that even though he was aware of its problems, he still preferred a democracy that respects each individual equally as the best way to govern the people. One of the problems he was referring to was the number of corrupt or misguided people voting incorrectly. These days, it is widely assumed that the older are the wiser, yet the more time I spend with older generations, the more apparent it becomes that humanity is often lost in them and that they are not always the ones who should be followed. Logically, younger people are often more adaptable and better equipped to understand today's problems. The younger mind needs to be respected more for its ability to engage with the modern world, as they are the ones educated to live in it. While I do not advocate for younger individuals to hold greater voting power, addressing this flaw in democracy means listening to them much more during everyday life.
 
