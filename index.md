@@ -8,6 +8,8 @@ Each essay is published in the order I wrote them in, and I will eventually add 
 
 Update: Turns out I came down with a cold on New Year's Day, even though I didn't do anything in general lately except go to the beach a few times a day. So this project was postponed and now becomes more complicated. But oh well. It's mostly just the dates that are inserted manually that I need to try to be truthful about. 
 
+- [Curbing Inflation](curbing-inflation)
+
 - [What Is Socialism?](what-is-socialism.html)
 
 - [Don DeLillo](don-delillo.md)
