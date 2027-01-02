@@ -1,5 +1,5 @@
 # What Is Socialism?
-*Published January 1, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/what-is-socialism.md))*
+*Published January 2, 2027 ([Verify on GitHub](https://github.com/realdeke/realdeke.github.io/commits/main/what-is-socialism.md))*
 
 > "The economic anarchy of capitalist society as it exists today is, in my opinion, the real source of the evil. We see before us a huge community of producers the members of which are unceasingly striving to deprive each other of the fruits of their collective labor -- not by force, but on the whole in faithful compliance with legally established rules.... I am convinced there is only one way to eliminate these grave evils, namely through the establishment of a socialist economy.... In such an economy, the means of production are owned by society itself and are utilized in a planned fashion. A planned economy, which adjusts production to the needs of the community, would distribute the work to be done among all those able to work and would guarantee a livelihood to every man, woman, and child." — Albert Einstein
 
