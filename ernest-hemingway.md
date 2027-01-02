@@ -12,5 +12,6 @@ I usually like to read through the works of the writers who are still living mor
 
 Additional Notes & Marginalia
 
-• 4/22/2023: "The sun also rises" appears near the beginning of the book of Ecclesiastes (1:5): "Also, the sun rises and the sun sets; and hurries to the places it rises again." Part of the reason my eyes skipped over it before is that Hemingway changed the way it was presented, shifting not only the word order, but its meaning.
-• On Literary Influence: It is common for writers to use the work of other writers for their inspiration and change the meaning of the sentences, or use phrases to create new sentences with new meanings (I've seen DeLillo use Pynchon as inspiration, and Pynchon once fought for the right to use other writers as inspiration without it being known as plagiarism). I think this is similar to what Harold Bloom was trying to suggest in his book The Anxiety of Influence.
+4/22/2023: "The sun also rises" appears near the beginning of the book of Ecclesiastes (1:5): "Also, the sun rises and the sun sets; and hurries to the places it rises again." Part of the reason my eyes skipped over it before is that Hemingway changed the way it was presented, shifting not only the word order, but its meaning.
+
+On Literary Influence: It is common for writers to use the work of other writers for their inspiration and change the meaning of the sentences, or use phrases to create new sentences with new meanings (I've seen DeLillo use Pynchon as inspiration, and Pynchon once fought for the right to use other writers as inspiration without it being known as plagiarism). I think this is similar to what Harold Bloom was trying to suggest in his book The Anxiety of Influence.
